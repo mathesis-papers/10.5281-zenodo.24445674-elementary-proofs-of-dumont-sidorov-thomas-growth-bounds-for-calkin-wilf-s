@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "coons-strict-adjacent-multiplicity-growth",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/coons-strict-adjacent-multiplicity-growth",
-  "site_url": "https://papers.trureturing.org/coons-strict-adjacent-multiplicity-growth/",
   "doi": "10.5281/zenodo.24445675",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/coons-strict-adjacent-multiplicity-growth",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/coons-strict-adjacent-multiplicity-growth/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "coons-strict-adjacent-multiplicity-growth"
 }
