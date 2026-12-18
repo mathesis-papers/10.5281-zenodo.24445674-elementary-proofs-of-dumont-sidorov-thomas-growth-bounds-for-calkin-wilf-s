@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.24445675",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24445674-elementary-proofs-of-dumont-sidorov-thomas-growth-bounds-for-calkin-wilf-s/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24445674-elementary-proofs-of-dumont-sidorov-thomas-growth-bounds-for-calkin-wilf-s/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24445674-elementary-proofs-of-dumont-sidorov-thomas-growth-bounds-for-calkin-wilf-s",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24445674-elementary-proofs-of-dumont-sidorov-thomas-growth-bounds-for-calkin-wilf-s/",
